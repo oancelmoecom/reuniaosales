@@ -1,0 +1,6 @@
+{
+  "name": "SALES CONTROL",
+  "description": "Sistema profissional de gestão de reuniões, agendamentos, previsões de vendas e controle financeiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
